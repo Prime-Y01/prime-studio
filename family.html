@@ -28,32 +28,32 @@
       <h1><img class="product-icon" src="./assets/family-icon.png" width="54" height="54" alt="">Family App</h1>
       <p class="intro">把不同模型放进同一个房间。让它们各自回答、互相点评，在分歧出现的地方看清理由。</p>
       <div class="buttons">
-        <a class="button primary" href="https://github.com/Prime-Y01/family-app/releases/tag/v0.3.0">获取 Windows 版 <span aria-hidden="true">↓</span></a>
+        <a class="button primary" href="https://github.com/Prime-Y01/family-app/releases/tag/v0.4.0">获取 Windows 版 <span aria-hidden="true">↓</span></a>
         <a class="button" href="#install">安装指南 ↓</a>
         <a class="button" href="https://github.com/Prime-Y01/family-app">查看源码 <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="release">公开版 v0.3.0；多模型评审工作台目前属于本地开发版。</p>
+      <p class="release">公开版 v0.4.0，已包含多模型评审：一份简报，2–6 个模型各自独立作答。</p>
     </section>
       <section class="demo" aria-labelledby="demo-title">
-        <div class="demo-head"><h2 id="demo-title">在客厅比较两份答复</h2><small>交互示例</small></div>
-        <div class="tabs" role="tablist" aria-label="场景切换" hidden><button type="button" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" tabindex="0">提问</button><button type="button" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" tabindex="-1">成员 A</button><button type="button" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" tabindex="-1">成员 B</button></div>
-        <div class="frame" id="step-0"><small>客厅 · 用户消息</small><h3>你在客厅发出问题</h3><p>「第一次用这个软件，怎样知道模型配置成功了？」</p></div><div class="frame" id="step-1"><small>成员 A · 示例回复</small><h3>先试一条私聊</h3><p>「给刚配置好的成员发一句你好。收到它的回答，就说明这个模型能连通。」</p></div><div class="frame" id="step-2"><small>成员 B · 示例回复</small><h3>再比较两个成员</h3><p>「给第二个成员也配好密钥。在客厅发同一道题，核对两条回答各自的署名。」</p></div>
+        <div class="demo-head"><h2 id="demo-title">用多模型评审比较几份答复</h2><small>交互示例</small></div>
+        <div class="tabs" role="tablist" aria-label="场景切换" hidden><button type="button" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" tabindex="0">提问</button><button type="button" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" tabindex="-1">回答</button><button type="button" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" tabindex="-1">结论</button></div>
+        <div class="frame" id="step-0"><small>多模型评审 · 简报</small><h3>同一份简报发给三个模型</h3><p>「周五开放下载，请从首次使用体验评估这个发布方案。」</p></div><div class="frame" id="step-1"><small>各自独立作答 · 互不影响</small><h3>三份回答并排出现</h3><p>成员 A 说先补启动引导，成员 B 说先做反馈入口，成员 C 指出两边都漏了回滚预案。</p></div><div class="frame" id="step-2"><small>结果按选择顺序展示</small><h3>分歧处一眼可见</h3><p>三份回答并列，谁在猜测、谁指出共同盲点，比较一下就能判断，不用只信一份答案。</p></div>
       </section>
     </div>
 
     <div class="cols">
       <section id="install" class="how" aria-labelledby="how-title">
         <h2 id="how-title">安装与首次使用</h2>
-        <a class="more-link" href="https://github.com/Prime-Y01/family-app/releases/tag/v0.3.0">获取 Windows 版 ↓</a>
-        <ol><li><strong>下载</strong>打开 Windows 发布页，在 Assets 中选择 family-app-v0.3.0.zip。</li><li><strong>启动</strong>把 ZIP 完整解压到本机文件夹，双击「启动家庭.bat」。窗口启动需要 Microsoft Edge WebView2 运行时。</li><li><strong>配置成员</strong>点左侧「＋ 添加成员」并导入示例阵容。点成员旁的编辑按钮，填写供应商 API Key 和该账号可用的模型 ID，保存。</li><li><strong>收到第一条回复</strong>选中已配置的成员发起私聊，发送「用一句话介绍自己」。收到带成员名的回复即连接成功。要试上面的客厅示例，再配好第二个成员。</li></ol>
-        <a class="more-link" href="https://github.com/Prime-Y01/family-app/blob/v0.3.0/README.md">查看项目说明 <span aria-hidden="true">↗</span></a>
+        <a class="more-link" href="https://github.com/Prime-Y01/family-app/releases/tag/v0.4.0">获取 Windows 版 ↓</a>
+        <ol><li><strong>下载</strong>打开 Windows 发布页，在 Assets 中选择 family-app-v0.4.0.zip。</li><li><strong>启动</strong>把 ZIP 完整解压到本机文件夹，双击 run.bat。需先安装 Python 3.10+ 并加入 PATH；想要独立窗口可运行 build-shell.bat 编译一次。</li><li><strong>配置成员</strong>点左侧「＋ 添加成员」并导入示例阵容。点成员旁的编辑按钮，填写供应商 API Key 和该账号可用的模型 ID，保存。</li><li><strong>开始评审</strong>点聊天顶部的「多模型评审」，粘贴一份简报，勾选 2 个以上已配置的成员，点开始。回答按选择顺序列出，单个通道失败不影响其他意见。</li></ol>
+        <a class="more-link" href="https://github.com/Prime-Y01/family-app/blob/v0.4.0/README.md">查看项目说明 <span aria-hidden="true">↗</span></a>
       </section>
       <section class="specs" aria-labelledby="specs-title">
         <h2 id="specs-title">项目信息</h2>
         <ul class="facts"><li><span>运行环境</span><b>Windows 10 / 11</b></li><li><span>配置</span><b>只在本机保存 API Key</b></li></ul>
         <label for="release-url">发布页地址</label>
         <div class="install-row">
-          <input type="url" id="release-url" value="https://github.com/Prime-Y01/family-app/releases/tag/v0.3.0" readonly spellcheck="false">
+          <input type="url" id="release-url" value="https://github.com/Prime-Y01/family-app/releases/tag/v0.4.0" readonly spellcheck="false">
           <button class="copy" type="button" data-copy="release-url" aria-label="复制发布页地址" hidden>复制</button>
         </div>
         <span class="copy-status" role="status"></span>
