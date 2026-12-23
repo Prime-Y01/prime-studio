@@ -54,7 +54,7 @@
         try { copied = document.execCommand('copy'); } catch { /* Clipboard unavailable */ }
         if (copied) button.focus();
       }
-      status.textContent = copied ? '已复制发布页地址。' : '无法自动复制。地址已选中，请手动复制。';
+      status.textContent = copied ? (button.dataset.success || '已复制发布页地址。') : '无法自动复制。地址已选中，请手动复制。';
     });
   }
 })();
