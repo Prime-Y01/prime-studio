@@ -56,6 +56,10 @@ button, .button { border: 1px solid var(--line); background: #fff; border-radius
 .how li + li { margin-top: 8px; }
 .how h2 { margin-bottom: 8px; }
 #install { scroll-margin-top: 20px; }
+.how p.guide-note { margin: 12px 0; padding: 12px 15px; background: var(--surface); border-left: 3px solid var(--blue); color: var(--muted); }
+.how ol a, .how details a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+.how code { overflow-wrap: anywhere; }
+.how details { border-top: 1px solid var(--line); }
 .frame { margin-top: 14px; padding: 19px; background: #fff; border: 1px solid var(--line); border-radius: 10px; min-height: 125px; }
 .frame p, .how ol, .more p { color: var(--muted); font-size: 15px; line-height: 1.8; }
 .frame p { margin-top: 7px; }

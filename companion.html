@@ -25,35 +25,41 @@
     <div class="overview">
     <section class="hero">
       <span class="platform">AstrBot 插件</span>
-      <h1>AstrBot Companion</h1>
-      <p class="intro">让她来到你的世界。</p>
+      <h1>予其真实 · 伴侣引擎</h1>
+      <p class="intro">给 AstrBot 角色一套连续的日常：自定义作息与活动，在内置面板查看心情、关系、爱好成长和长期记忆。主动私聊已内置，默认关闭。公开版不含桌面小窗和语音。</p>
       <div class="buttons">
-        <a class="button primary" href="https://github.com/Prime-Y01/AstrBot_plugin_companion/releases/tag/v0.4.0">获取 AstrBot 插件 <span aria-hidden="true">↓</span></a>
-        <a class="button" href="#install">安装指南 ↓</a>
+        <a class="button primary" href="#install">查看市场安装步骤 ↓</a>
         <a class="button" href="https://github.com/Prime-Y01/AstrBot_plugin_companion">查看源码 <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="release">公开版 v0.4.0，提供状态面板、记忆星图和可选的主动判定。完整作息引擎、桌面小窗和语音均未包含。</p>
+      <p class="release">AstrBot Companion · 公开版 v1.4.0 · 已上架 AstrBot 插件市场（prime-y01）</p>
     </section>
       <section class="demo" aria-labelledby="demo-title">
         <div class="demo-head"><h2 id="demo-title">看一次私聊如何进入面板</h2><small>交互示例</small></div>
         <div class="tabs" role="tablist" aria-label="场景切换" hidden><button type="button" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" tabindex="0">发私聊</button><button type="button" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" tabindex="-1">看此刻</button><button type="button" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" tabindex="-1">看成长</button></div>
-        <div class="frame" id="step-0"><small>AstrBot · 主人私聊</small><h3>给角色留一句话</h3><p>以主人账号给 bot 发私聊「今天第一次做了苹果派」。默认设置下，插件记录这次聊天。</p></div><div class="frame" id="step-1"><small>面板 · 此刻 / 今天</small><h3>活动切到「陪你聊天」</h3><p>回到本地面板，「此刻」显示聊天活动。「今天」也会多一条和你说过话的记录。</p></div><div class="frame" id="step-2"><small>面板 · 成长</small><h3>留下一个「第一次」</h3><p>这句话含有「第一次」，会触发成长里程碑。打开「成长」可以核对刚才的事件。</p></div>
+        <div class="frame" id="step-0"><small>AstrBot · 主人私聊</small><h3>给角色留一句话</h3><p>例如，绑定一个主人账号后，用这个账号给 bot 私聊「今天第一次做了苹果派」。</p></div><div class="frame" id="step-1"><small>面板 · 此刻 / 今天</small><h3>看看她正在做什么</h3><p>回到面板，在「此刻」查看活动与心情，在「今天」查看当天的记录。</p></div><div class="frame" id="step-2"><small>面板 · 成长</small><h3>回看重要时刻</h3><p>打开「成长」看看最近的里程碑。记忆与成长会随使用积累，不要求每句私聊都生成新条目。</p></div>
       </section>
     </div>
 
     <div class="cols">
       <section id="install" class="how" aria-labelledby="how-title">
-        <h2 id="how-title">安装与首次使用</h2>
-        <a class="more-link" href="https://github.com/Prime-Y01/AstrBot_plugin_companion/releases/tag/v0.4.0">获取 AstrBot 插件 ↓</a>
-        <ol><li><strong>下载</strong>打开发布页，在 Assets 中保存 astrbot_plugin_companion_v0.4.0.zip，保留 ZIP 原样。</li><li><strong>安装</strong>在 AstrBot WebUI 的插件管理中选「上传安装」，选择 ZIP 并启用插件。首次使用可保留默认示例数据。</li><li><strong>打开面板</strong>用管理员账号给 bot 发 /面板，在运行 AstrBot 的机器上打开返回的地址。v0.4.0 默认地址是 http://127.0.0.1:8766，实际端口以回复为准。</li><li><strong>验证一次私聊</strong>在默认插件模式下，用主人账号（未指定时为管理员）私聊「今天第一次做了苹果派」。回到面板，确认「此刻」切换到「陪你聊天」。</li></ol>
-        <a class="more-link" href="https://github.com/Prime-Y01/AstrBot_plugin_companion/releases/tag/v0.4.0">查看项目说明 <span aria-hidden="true">↗</span></a>
+        <h2 id="how-title">在 AstrBot 插件市场安装</h2>
+        <ol>
+          <li><strong>先确认你的 bot 能正常聊天</strong>需要一个已运行的 AstrBot，并已配置好模型和消息平台。予其真实是插件，不是独立 App。</li>
+          <li><strong>在插件市场搜索「予其真实」</strong>进入 AstrBot 管理面板的「插件 → 插件市场」，搜「予其真实」或「伴侣引擎」。选「予其真实 · 伴侣引擎」，核对发布者为 <code>prime-y01</code>。</li>
+          <li><strong>点「安装」，确认启用</strong>回到「已安装」，找到插件，确认已启用且没有显示加载失败。正常安装不需要下载、解压或上传 ZIP。</li>
+          <li><strong>给 bot 私聊发送 <code>/面板</code></strong>用 AstrBot 管理员账号发送。请在运行 AstrBot 的那台电脑打开返回的地址（默认 <code>http://127.0.0.1:8766</code>，以回复或日志为准）。</li>
+          <li><strong>用绑定的主人账号试一次私聊</strong>在插件设置的 <code>owner_ids</code> 中填入一个主人账号，保存并重载插件。用这个账号给 bot 发一句话，再回面板查看活动。不必等它主动联系你。</li>
+        </ol>
+        <p class="guide-note">如果 AstrBot 在服务器或容器里，<code>127.0.0.1</code> 不指向你手里的手机或电脑。请让部署者确认面板访问方式，不要直接开放到公网。</p>
+        <details><summary>备用：市场无法安装，想手动上传 ZIP</summary><p>前往<a href="https://github.com/Prime-Y01/AstrBot_plugin_companion/releases/tag/v1.4.0">v1.4.0 发布页</a>，在 Assets 下载 <code>astrbot_plugin_companion-1.4.0.zip</code>，不解压。在 AstrBot 插件管理选择「上传安装」，装好后同样回「已安装」确认已启用。</p></details>
+        <a class="more-link" href="https://github.com/Prime-Y01/AstrBot_plugin_companion#readme">查看项目说明 <span aria-hidden="true">↗</span></a>
       </section>
       <section class="specs" aria-labelledby="specs-title">
         <h2 id="specs-title">项目信息</h2>
         <ul class="facts"><li><span>运行环境</span><b>AstrBot</b></li><li><span>数据</span><b>保存在插件数据目录</b></li></ul>
         <label for="release-url">发布页地址</label>
         <div class="install-row">
-          <input type="url" id="release-url" value="https://github.com/Prime-Y01/AstrBot_plugin_companion/releases/tag/v0.4.0" readonly spellcheck="false">
+          <input type="url" id="release-url" value="https://github.com/Prime-Y01/AstrBot_plugin_companion/releases/latest" readonly spellcheck="false">
           <button class="copy" type="button" data-copy="release-url" aria-label="复制发布页地址" hidden>复制</button>
         </div>
         <span class="copy-status" role="status"></span>
@@ -64,7 +70,7 @@
 
     <section class="more" aria-labelledby="faq-title">
       <h2 id="faq-title">常见问题</h2>
-      <details open><summary>主动判定会直接发出消息吗？</summary><p>v0.4.0 的主动判定默认关闭。启用后它只判断是否适合联系，实际发送由宿主侧接入。</p></details><details><summary>删除插件会带走我的数据吗？</summary><p>记忆与状态保存在插件自己的数据目录里，卸载插件并删除该目录即一并清除，不影响 AstrBot 主数据。</p></details>
+      <details open><summary>安装后为什么没有主动私聊？</summary><p>主动私聊默认关闭。若希望角色主动联系你，先配好模型，再开启 <code>proactive_enabled</code> 并重载。角色会根据当时的状态判断是否联系，合适时才请模型写一条私聊给主人，不会一开启就立刻发消息。</p></details><details><summary>为什么没有自动记忆？</summary><p>确认 <code>owner_ids</code> 里只填了一个主人账号，保存后重载。留空或填多人时，内置自动记忆会暂停。</p></details><details><summary>要重新安装，怎样保留数据？</summary><p>先备份插件数据目录。记忆与状态保存在那里，不要把数据目录当作安装包删除。</p></details>
       <details>
         <summary>在哪里反馈问题？</summary>
         <p>在 <a href="https://github.com/Prime-Y01/AstrBot_plugin_companion/issues">GitHub Issues</a> 写下版本号、操作步骤和报错信息，方便复现。</p>

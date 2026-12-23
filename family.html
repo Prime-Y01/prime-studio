@@ -28,11 +28,11 @@
       <h1><img class="product-icon" src="./assets/family-icon.png" width="54" height="54" alt="">Family App</h1>
       <p class="intro">导入绘图模型后，可以在 GPT 或通义千问（Qwen）的私聊中生成图片。也可以把同一份简报交给 2–6 个成员模型，比较各自的评审意见。</p>
       <div class="buttons">
-        <a class="button primary" href="https://github.com/Prime-Y01/family-app/releases/download/v0.5.0/family-app-v0.5.0.zip">下载 Windows ZIP <span aria-hidden="true">↓</span></a>
+        <a class="button primary" href="https://github.com/Prime-Y01/family-app/releases/download/v0.5.0/family-app-v0.5.0.zip">下载 Windows 版 ZIP <span aria-hidden="true">↓</span></a>
         <a class="button" href="#install">安装指南 ↓</a>
         <a class="button" href="https://github.com/Prime-Y01/family-app">查看源码 <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="release">v0.5.0 · 私聊绘图每次生成 1 张，可附最多 3 张参考图。</p>
+      <p class="release">v0.5.0 · 先安装 Python，下载后完整解压。默认在本机浏览器中使用。</p>
     </section>
       <section class="demo" aria-labelledby="demo-title">
         <div class="demo-head"><h2 id="demo-title">在私聊里画一张海报</h2><small>交互示例</small></div>
@@ -43,9 +43,19 @@
 
     <div class="cols">
       <section id="install" class="how" aria-labelledby="how-title">
-        <h2 id="how-title">安装与首次使用</h2>
-        <a class="more-link" href="https://github.com/Prime-Y01/family-app/releases/download/v0.5.0/family-app-v0.5.0.zip">下载 Windows ZIP ↓</a>
-        <ol><li><strong>下载</strong>下载 v0.5.0 发布页 Assets 中的 family-app-v0.5.0.zip，完整解压到本机文件夹。</li><li><strong>启动</strong>安装 Python 3.10 或更高版本并加入 PATH。在解压目录双击 run.bat，保持窗口打开，用浏览器访问窗口显示的本机地址（默认 http://127.0.0.1:8760/）。</li><li><strong>私聊绘图</strong>在「🔑 密钥」填写有效的接口密钥。点 GPT 或通义千问成员旁的 ✎，打开「绘图模型」，核对模型与服务地址，点「同意并导入绘图模型」。进入该成员私聊，填写绘图描述，可附 0–3 张参考图。提交后每次生成 1 张。</li><li><strong>多模型评审</strong>在「🔑 密钥」配置密钥，在成员编辑页选择账号可用的模型 ID。点聊天顶部的「多模型评审」，输入同一份简报，选择 2–6 个已配置的成员。它们独立作答，结果按选择顺序展示。</li></ol>
+        <h2 id="how-title">从下载到发出第一句话</h2>
+        <p class="guide-note">这是 Windows 压缩包，不是双击即装的 EXE。普通用法只需 Python 和浏览器，不用装 Node、Git、.NET，也不用运行 pip 命令。</p>
+        <ol>
+          <li><strong>先准备 Python 3.10 或更高版本</strong>没有安装过？从 <a href="https://www.python.org/downloads/windows/">Python 官网</a>下载 Windows 安装程序。安装时勾选 <code>Add python.exe to PATH</code>。装完从开始菜单新开一个「终端」，输入 <code>python --version</code> 并回车；看到 Python 3.10 或更高版本再继续。已满足就不用重装。</li>
+          <li><strong>下载 Family App 的 ZIP</strong>点<a href="https://github.com/Prime-Y01/family-app/releases/download/v0.5.0/family-app-v0.5.0.zip">下载 Windows 版 ZIP</a>。若从 GitHub 发布页下载，在 Assets 下选 <code>family-app-v0.5.0.zip</code>，不要选 Source code（源码）。</li>
+          <li><strong>右键 ZIP，选「全部解压」</strong>解压到普通文件夹，例如 <code>D:\Family</code>。不要直接在压缩包预览里打开文件。</li>
+          <li><strong>在解压后的文件夹双击 <code>run.bat</code></strong>如果只看到一层子文件夹，先打开它。启动后会出现一个黑色窗口，让它保持开着。</li>
+          <li><strong>自己打开浏览器</strong>在同一台电脑上打开 <a href="http://127.0.0.1:8760/">http://127.0.0.1:8760/</a>（以黑色窗口显示的地址为准）。不会自动弹出独立窗口；用完关闭黑色窗口就会停止服务。</li>
+          <li><strong>添加一个成员，试聊一句</strong>第一次看到空客厅是正常的。点「＋」添加成员，选供应商模板，填写你自己的 API Key 和账号能用的模型 ID，保存。打开这个成员的私聊，发「报你的模型名」；能收到回复就跑通了。先配一个即可。</li>
+        </ol>
+        <p class="guide-note">聊天或绘图需要联网并有可用的模型账号。安装包不赠送密钥或额度，费用以供应商为准。</p>
+        <details><summary>卡住了？先看这里</summary><p>提示找不到 Python：检查安装时是否勾选 PATH，装好后新开终端再试。网页打不开：先看黑色窗口是否还开着，按窗口里实际显示的地址打开。网页能开但聊天没回复：核对密钥、模型 ID、网络及账号额度。</p></details>
+        <details><summary>进阶：我一定要用独立窗口吗？</summary><p>不用。浏览器就是默认界面，独立桌面窗口是可选的进阶方式，不是这次启动所需的步骤。</p></details>
         <a class="more-link" href="https://github.com/Prime-Y01/family-app/blob/v0.5.0/README.md">查看项目说明 <span aria-hidden="true">↗</span></a>
       </section>
       <section class="specs" aria-labelledby="specs-title">
