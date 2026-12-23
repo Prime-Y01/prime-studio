@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="./assets/favicon.svg?v=1" type="image/svg+xml">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="导入绘图模型后，可以在 GPT 或通义千问（Qwen）的私聊中生成图片。也可以把同一份简报交给 2–6 个成员模型，比较各自的评审意见。">
+  <meta name="description" content="把多个 AI 放进同一个房间，一起干活。同一份简报交给 2–6 个成员各自独立作答，也能分头讨论、认领任务，在比较观点与分工中看清分歧。">
   <title>Family App — Primey Studio</title>
   <link rel="stylesheet" href="./detail.css">
 </head>
@@ -26,7 +26,7 @@
     <section class="hero">
       <span class="platform">Windows 应用</span>
       <h1><img class="product-icon" src="./assets/family-icon.png" width="54" height="54" alt="">Family App</h1>
-      <p class="intro">导入绘图模型后，可以在 GPT 或通义千问（Qwen）的私聊中生成图片。也可以把同一份简报交给 2–6 个成员模型，比较各自的评审意见。</p>
+      <p class="intro">把多个 AI 放进同一个房间，一起干活。可以在客厅共同讨论，也可以把同一份简报交给 2–6 个成员独立作答，或认领任务分头推进，比较观点与分工。</p>
       <div class="buttons">
         <a class="button primary" href="https://github.com/Prime-Y01/family-app/releases/download/v0.5.0/family-app-v0.5.0.zip">下载 Windows 版 ZIP <span aria-hidden="true">↓</span></a>
         <a class="button" href="#install">安装指南 ↓</a>
@@ -35,9 +35,11 @@
       <p class="release">v0.5.0 · 先安装 Python，下载后完整解压。默认在本机浏览器中使用。</p>
     </section>
       <section class="demo" aria-labelledby="demo-title">
-        <div class="demo-head"><h2 id="demo-title">在私聊里画一张海报</h2><small>交互示例</small></div>
-        <div class="tabs" role="tablist" aria-label="场景切换" hidden><button type="button" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" tabindex="0">选模型</button><button type="button" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" tabindex="-1">加参考图</button><button type="button" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" tabindex="-1">看结果</button></div>
-        <div class="frame" id="step-0"><small>私聊绘图 · 模型</small><h3>打开 GPT 私聊</h3><p>先导入对应的绘图模型，再打开这个成员的私聊，进入绘图面板。通义千问也有自己的私聊绘图入口。</p></div><div class="frame" id="step-1"><small>私聊绘图 · 最多 3 张参考图</small><h3>让模型参考海报的配色</h3><p>输入「画一张周末书市海报，沿用图 1 的蓝绿色」。附上 1 张配色参考图，也可以只用文字描述。</p></div><div class="frame" id="step-2"><small>私聊绘图 · 每次 1 张</small><h3>在这次私聊中查看海报</h3><p>提交后，所选绘图接口会收到描述和参考图。生成成功后，私聊中会出现 1 张海报。</p></div>
+        <div class="demo-head"><h2 id="demo-title">看三个模型怎样评审同一份发布简报</h2><small>交互示例</small></div>
+        <div class="tabs" role="tablist" aria-label="场景切换" hidden><button type="button" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" tabindex="0">交简报</button><button type="button" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" tabindex="-1">三份回答</button><button type="button" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" tabindex="-1">作比较</button></div>
+        <div class="frame" id="step-0"><small>多模型评审 · 同一份简报</small><h3>周五开放下载，先准备什么？</h3><p>把同一份简报交给三位成员：「周五开放下载。请从首次使用体验评估这个发布方案：上线前最该先准备什么？」</p></div>
+        <div class="frame" id="step-1"><small>各自独立作答 · 互不影响</small><h3>三个成员，三种关注点</h3><p><strong>成员甲 · 首次使用：</strong>先在新电脑上从头装一遍，把填模型 ID 和密钥的步骤写进指南。</p><p><strong>成员乙 · 反馈入口：</strong>先做反馈模板，让用户带上系统、版本号和复现步骤，方便定位问题。</p><p><strong>成员丙 · 回滚预案：</strong>前两位漏了回滚：还要定发布后发现问题怎么撤回、怎么通知已经下载的用户。</p></div>
+        <div class="frame" id="step-2"><small>结果按选择顺序展示</small><h3>把不同观点放在一起比较</h3><p>成员甲先抓首次安装体验，成员乙先补反馈入口，成员丙提醒还要有回滚预案。同一份简报，三份回答各有所长。</p></div>
       </section>
     </div>
 
