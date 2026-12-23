@@ -9,6 +9,7 @@
   <meta name="description" content="把多个 AI 放进同一个房间，一起干活。同一份简报交给 2–6 个成员各自独立作答，也能分头讨论、认领任务，在比较观点与分工中看清分歧。">
   <title>Family App — Primey Studio</title>
   <link rel="stylesheet" href="./detail.css">
+  <link rel="stylesheet" href="./milestones.css">
 </head>
 <body>
   <aside class="promo"><a href="https://enderroses.zhake.win/dashboard" rel="sponsored">中转站推荐 <span aria-hidden="true">↗</span></a></aside>
@@ -83,11 +84,161 @@
       </details>
     </section>
 
-    <section id="milestones" class="more" aria-labelledby="milestones-title" style="border-top:0">
-      <h2 id="milestones-title">更新里程</h2>
-      <p><strong>v0.5.0 · 私聊绘图</strong>　在 GPT 或通义千问（Qwen）成员的私聊里，用文字和最多 3 张参考图生成图片，每次 1 张。<a href="https://github.com/Prime-Y01/family-app/releases/tag/v0.5.0">查看 v0.5.0 发布说明 <span aria-hidden="true">↗</span></a></p>
-      <p><strong>v0.4.0 · 多模型评审</strong>　把同一份简报交给 2–6 个成员，让它们各自独立作答，再对照不同意见。<a href="https://github.com/Prime-Y01/family-app/releases/tag/v0.4.0">查看 v0.4.0 发布说明 <span aria-hidden="true">↗</span></a></p>
-      <p><strong>v0.3.0 · 切换成员模型</strong>　在侧栏点成员的模型名即可切换，改完立即生效，不用改文件，也不用重启。<a href="https://github.com/Prime-Y01/family-app/releases/tag/v0.3.0">查看 v0.3.0 发布说明 <span aria-hidden="true">↗</span></a></p>
+    <section id="milestones" class="milestone-section" aria-labelledby="family-history-title">
+  <div class="milestone-heading">
+    <p class="milestone-kicker">FAMILY APP · RELEASE STORIES</p>
+    <h2 id="family-history-title">Family App 更新历程</h2>
+    <p class="milestone-lede">从切换模型、独立评审到私聊绘图。三个版本，三幅功能示意，按正常页面顺序向下阅读。</p>
+  </div>
+  <ol class="milestone-posters">
+    <li class="milestone-poster fm-draw">
+      <div class="fm-top">
+        <div class="fm-badge"><span class="fm-version">v0.5.0</span><span class="fm-feature">私聊绘图</span></div>
+        <span class="fm-notice">功能示意 · 非实际截图</span>
+      </div>
+      <div class="fm-lead">
+        <h3>把想象说出来，<br><span>在私聊里画出来。</span></h3>
+        <p>在已导入绘图模型的 GPT 或通义千问成员私聊里，写下描述，也可以附上最多 3 张参考图。每次提交生成一张图，结果留在这段对话里。</p>
+      </div>
+      <div class="draw-stage" aria-hidden="true">
+        <div class="draw-prompt">
+          <span class="fm-label">文字描述</span>
+          <p>“雨后的河埠，<br>暖灯映在水面。”</p>
+          <span class="draw-route">交给已导入绘图模型的成员 · 在私聊中生成</span>
+        </div>
+        <span class="draw-plus">＋</span>
+        <div class="draw-refs">
+          <span class="fm-label">参考图 · 最多 3 张</span>
+          <div class="draw-polaroids">
+            <div class="draw-polaroid"><span class="dp-art dp-art1"></span><small>参考 1</small></div>
+            <div class="draw-polaroid"><span class="dp-art dp-art2"></span><small>参考 2</small></div>
+            <div class="draw-polaroid"><span class="dp-art dp-art3"></span><small>参考 3</small></div>
+          </div>
+          <span class="draw-hint">可选择、拖入或粘贴 · 按加入顺序提交</span>
+        </div>
+        <div class="draw-make"><span>生成</span><span class="draw-make-arrow">→</span></div>
+        <div class="draw-result">
+          <span class="fm-label">成图 · 每次 1 张</span>
+          <div class="draw-frame">
+            <svg viewBox="0 0 360 260" focusable="false">
+              <defs>
+                <linearGradient id="fmDrawSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd88d"/><stop offset=".55" stop-color="#ffaf84"/><stop offset="1" stop-color="#f58979"/></linearGradient>
+                <linearGradient id="fmDrawWater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e78b76"/><stop offset=".55" stop-color="#9f4e5e"/><stop offset="1" stop-color="#5e304b"/></linearGradient>
+              </defs>
+              <rect width="360" height="260" fill="url(#fmDrawSky)"/>
+              <circle cx="261" cy="74" r="51" fill="#ffe4a4" opacity=".25"/>
+              <circle cx="261" cy="74" r="29" fill="#fff1b7"/>
+              <path d="M0 144 Q55 112 119 134 T213 135 Q266 121 317 128 T360 119 V260 H0Z" fill="#dc7d72" opacity=".8"/>
+              <path d="M0 162 Q67 134 139 151 T266 148 Q312 139 360 149 V260 H0Z" fill="#9d4959"/>
+              <rect y="165" width="360" height="95" fill="url(#fmDrawWater)"/>
+              <g opacity=".75">
+                <path d="M231 173 Q260 160 289 173 Q288 188 260 194 Q234 188 231 173Z" fill="#ffdda0" opacity=".32"/>
+                <path d="M238 177 Q260 168 282 177 Q278 188 260 191 Q242 188 238 177Z" fill="#ffe9b4" opacity=".55"/>
+                <rect x="234" y="200" width="52" height="3" rx="1.5" fill="#ffd69a" opacity=".6"/>
+                <rect x="223" y="212" width="74" height="3" rx="1.5" fill="#ffd69a" opacity=".42"/>
+                <rect x="243" y="225" width="34" height="3" rx="1.5" fill="#ffd69a" opacity=".36"/>
+                <rect x="250" y="238" width="20" height="3" rx="1.5" fill="#ffd69a" opacity=".25"/>
+              </g>
+              <g fill="#402034">
+                <path d="M0 174V147L27 121 54 147V174Z"/>
+                <path d="M45 174V135L91 94 137 135V174Z"/>
+                <path d="M127 174V148L151 128 176 148V174Z"/>
+                <rect x="183" y="147" width="38" height="27"/>
+                <path d="M174 147L202 124 230 147Z"/>
+              </g>
+              <g fill="#ffd678">
+                <rect x="76" y="128" width="8" height="11" rx="1"/>
+                <rect x="95" y="128" width="8" height="11" rx="1"/>
+                <rect x="115" y="128" width="8" height="11" rx="1"/>
+                <rect x="85" y="151" width="7" height="11" rx="1" opacity=".8"/>
+                <rect x="103" y="151" width="7" height="11" rx="1" opacity=".8"/>
+                <rect x="18" y="149" width="6" height="8" rx="1" opacity=".8"/>
+                <rect x="34" y="149" width="6" height="8" rx="1" opacity=".8"/>
+                <rect x="143" y="148" width="6" height="8" rx="1" opacity=".8"/>
+                <rect x="194" y="154" width="7" height="10" rx="1" opacity=".8"/>
+                <rect x="208" y="154" width="6" height="10" rx="1" opacity=".8"/>
+              </g>
+              <g fill="#fff6d5" opacity=".35">
+                <rect x="18" y="183" width="4" height="22" rx="2"/>
+                <rect x="113" y="181" width="4" height="30" rx="2"/>
+                <rect x="203" y="183" width="4" height="18" rx="2"/>
+              </g>
+              <path d="M55 216 Q88 227 126 216 L116 226 Q89 233 64 226Z" fill="#3b1c31"/>
+              <rect x="86" y="199" width="2" height="18" fill="#3b1c31"/>
+              <path d="M88 201 Q103 208 99 214 L88 214Z" fill="#ffe2a0" opacity=".8"/>
+              <g fill="#fbd69e" opacity=".5">
+                <rect x="20" y="239" width="38" height="2" rx="1"/>
+                <rect x="120" y="243" width="50" height="2" rx="1"/>
+                <rect x="285" y="229" width="44" height="2" rx="1"/>
+              </g>
+            </svg>
+          </div>
+          <span class="draw-saved">保存在当前成员的私聊</span>
+        </div>
+      </div>
+      <div class="fm-footer"><span>v0.5.0 新增 · 文字与参考图 → 一张图</span><a href="https://github.com/Prime-Y01/family-app/releases/tag/v0.5.0">查看 v0.5.0 发布说明 <span aria-hidden="true">↗</span></a></div>
+    </li>
+    <li class="milestone-poster fm-review">
+      <div class="fm-top">
+        <div class="fm-badge"><span class="fm-version">v0.4.0</span><span class="fm-feature">多模型评审</span></div>
+        <span class="fm-notice">功能示意 · 非实际截图</span>
+      </div>
+      <div class="fm-lead">
+        <h3>同一份简报，<br><span>2–6 份独立回答。</span></h3>
+        <p>在聊天顶部打开「多模型评审」，勾选 2–6 个已配置密钥的成员。每个模型收到完全相同的简报，各自作答，结果按选择顺序展示。</p>
+      </div>
+      <div class="review-stage" aria-hidden="true">
+        <div class="review-brief">
+          <div class="review-brief-head"><span>一份简报</span><small>最多 6000 字符</small></div>
+          <p>“周五开放下载，<br class="review-mobile-break">先准备什么？”</p>
+        </div>
+        <div class="review-fork"><i></i><i></i><i></i></div>
+        <div class="review-answers">
+          <div class="review-answer ra-a">
+            <div class="review-answer-head"><span class="review-avatar">甲</span><div><strong>成员甲</strong><small>先看首次使用</small></div></div>
+            <p>“先在新电脑上从头装一遍，把填模型 ID 和密钥的步骤写进指南。”</p>
+          </div>
+          <div class="review-answer ra-b">
+            <div class="review-answer-head"><span class="review-avatar">乙</span><div><strong>成员乙</strong><small>先补反馈入口</small></div></div>
+            <p>“先做反馈模板，让用户带上系统、版本号和复现步骤，方便定位问题。”</p>
+          </div>
+          <div class="review-answer ra-c">
+            <div class="review-answer-head"><span class="review-avatar">丙</span><div><strong>成员丙</strong><small>别忘了回滚</small></div></div>
+            <p>“前两位漏了回滚：还要定发布后发现问题怎么撤回、怎么通知已经下载的用户。”</p>
+          </div>
+        </div>
+        <div class="review-boundary"><span>独立作答</span><span>不带入聊天与记忆</span><span>不调用工具</span></div>
+      </div>
+      <div class="fm-footer"><span>v0.4.0 新增 · 一份简报，多方独立评审</span><a href="https://github.com/Prime-Y01/family-app/releases/tag/v0.4.0">查看 v0.4.0 发布说明 <span aria-hidden="true">↗</span></a></div>
+    </li>
+    <li class="milestone-poster fm-switch">
+      <div class="fm-top">
+        <div class="fm-badge"><span class="fm-version">v0.3.0</span><span class="fm-feature">切换成员模型</span></div>
+        <span class="fm-notice">功能示意 · 非实际截图</span>
+      </div>
+      <div class="fm-lead">
+        <h3>换个模型，<br><span>不用重启。</span></h3>
+        <p>在侧栏点成员的模型名，就会打开「切换模型」。选好立即生效，不用改文件，也不用重启。</p>
+      </div>
+      <div class="fm-switch-stage" aria-hidden="true">
+        <div class="switch-member">
+          <span class="switch-avatar">禾</span>
+          <div class="switch-member-info"><strong>成员 · 小禾</strong>模型 <span class="switch-model">模型 B <i>▾</i></span></div>
+        </div>
+        <div class="switch-panel">
+          <div class="switch-panel-head"><strong>切换模型</strong><span class="switch-live"><i></i>立即生效</span></div>
+          <div class="switch-source"><span>从成员自己的服务地址获取</span><b>↻ 重新拉取</b></div>
+          <div class="model-option"><i></i><span>模型 A</span><small>备选</small></div>
+          <div class="model-option chosen"><i></i><span>模型 B</span><small>已选中</small></div>
+          <div class="model-option"><i></i><span>模型 C</span><small>备选</small></div>
+          <div class="switch-reasoning"><span>推理等级 · 四档</span><div class="effort"><i>off</i><i class="on">low</i><i>medium</i><i>high</i></div></div>
+        </div>
+        <div class="switch-stamp"><span>不用</span><strong>重启</strong><small>立即生效</small></div>
+      </div>
+      <div class="fm-footer"><span>v0.3.0 新增 · 运行时切换模型 · 四档推理等级</span><a href="https://github.com/Prime-Y01/family-app/releases/tag/v0.3.0">查看 v0.3.0 发布说明 <span aria-hidden="true">↗</span></a></div>
+    </li>
+  </ol>
+
     </section>
 
     <nav class="next" aria-label="下一个项目">
