@@ -2,6 +2,7 @@
   const switcher = document.querySelector('.switcher');
   const tabs = [...switcher.querySelectorAll('a')];
   const panels = tabs.map(tab => document.getElementById(tab.hash.slice(1)));
+  const histories = [...document.querySelectorAll('[data-project-history]')];
   const examples = {
     coord: [
       { label:'派工', title:'主控发起验收', text:'请核对安装包清单的版本号是否与发布标签一致。', mark:'派', time:'14:20' },
@@ -37,6 +38,7 @@
       tab.tabIndex = selected ? 0 : -1;
       panels[i].hidden = !selected;
     });
+    histories.forEach(history => { history.hidden = history.dataset.projectHistory !== tabs[index].hash.slice(1); });
   }
 
   function selectFromHash() {
@@ -56,8 +58,10 @@
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       selectProduct(index);
-      // A local HTML file may not permit history rewriting.
-      try { history.replaceState(null, '', tab.hash); } catch { /* selection still works */ }
+      // Keep real history entries so Back returns to the previous project and its history.
+      if (location.hash !== tab.hash) {
+        try { history.pushState(null, '', tab.hash); } catch { location.hash = tab.hash; }
+      }
     });
     tab.addEventListener('keydown', event => {
       if (event.key === ' ') {
@@ -73,7 +77,11 @@
     });
   });
   if (!selectFromHash()) selectProduct(0);
-  window.addEventListener('hashchange', selectFromHash);
+  function restoreFromHistory() {
+    if (!selectFromHash() && !location.hash) selectProduct(0);
+  }
+  window.addEventListener('hashchange', restoreFromHistory);
+  window.addEventListener('popstate', restoreFromHistory);
   document.documentElement.classList.add('enhanced');
 
   for (const bar of document.querySelectorAll('[data-demo]')) {
