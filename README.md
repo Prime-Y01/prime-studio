@@ -1,14 +1,14 @@
 # Primey Studio
 
-Prime-Y01 的中文项目主页，包含协调板、Family App 和 AstrBot Companion。直接打开 `index.html` 即可本地浏览。页面使用相对路径，样式、交互及协调板安装包随站提供。Family App 与 AstrBot 的下载入口指向各自公开发布的版本。
+Prime-Y01 的中文项目主页，包含协调板、Family App 和 AstrBot Companion。直接打开 `index.html` 即可本地浏览。样式与交互随站提供；安装包指向各自公开发布的版本。
 
 ## 下载后怎么用
 
 下载完整网站 ZIP 后，先解压整个压缩包，再双击其中 `prime-studio` 目录下的 `index.html`。在首页选择一个产品，点「下载」取得对应安装包。产品详情页的「安装与首次使用」列出了安装步骤。
 
-### 协调板 v0.13.0
+### 协调板
 
-在 DSH「插件」启用「自定义插件索引」→「发现」→「添加索引源」，填入 `https://github.com/Prime-Y01/coord-bus`，保存后安装协调板。以后在「发现」刷新并点「更新」。如需手动安装，可[下载 v0.13.0 TGZ](./downloads/local-coord-bus-0.13.0.tgz)，在「添加插件」输入安装包的完整路径。
+在 DSH「插件」启用「自定义插件索引」→「发现」→「添加索引源」，填入 `https://github.com/Prime-Y01/coord-bus`，保存后安装协调板。以后在「发现」刷新并点「更新」。如需手动安装，可[下载最新版 TGZ](https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz)，在「添加插件」输入安装包的完整路径。
 
 旧会话进入顾问模式后，新建主会话，选工作区并点「接手会话」，选顾问并确认。新会话会收到前任关于各项工作、文件与待办的答复，无需角色或租约。
 
@@ -30,4 +30,4 @@ Prime-Y01 的中文项目主页，包含协调板、Family App 和 AstrBot Compa
 
 ## 更新网站
 
-首页和各项目页均为静态 HTML。更新协调板时替换 `downloads` 内的包并同步页面链接和版本。其它项目的下载入口指向特定 GitHub Release，发布新版后同步修改项目页。交互演示使用合成内容，在访客浏览器本地运行，不调用模型。
+从协调板 v0.14.0 开始，首页和详情页共用 GitHub 的固定最新版附件名 `local-coord-bus.tgz`。浏览器匿名读取 `/repos/Prime-Y01/coord-bus/releases/latest` 展示正式版本标签，不使用令牌；若 API 限流、断网或禁用 JS，仍保留“最新正式版”发布页与固定下载链接。以后发布正式 Release 并上传同名附件即可，不必再提交网站或复制安装包。该机制仅更新协调板的版本与下载入口，不自动改写功能指南，也不影响其他产品。交互演示使用合成内容，不调用模型。

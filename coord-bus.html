@@ -29,10 +29,10 @@
        <p class="intro">把旧会话的工作交给新会话：点选顾问，自动交接。无需角色或租约。</p>
       <div class="buttons">
          <a class="button primary" href="#install">在 DSH 中安装 ↓</a>
-         <a class="button" href="./downloads/local-coord-bus-0.13.0.tgz" download>下载 v0.13.0 安装包 <span aria-hidden="true">↓</span></a>
+          <a class="button" href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">下载最新版安装包 <span aria-hidden="true">↓</span></a>
         <a class="button" href="https://github.com/Prime-Y01/coord-bus">查看源码 <span aria-hidden="true">↗</span></a>
       </div>
-       <p class="release">当前版本：v0.13.0 · 支持顾问接替、角色交接和跨会话回执。</p>
+        <p class="release"><span data-coord-release>最新正式版</span> · <a href="https://github.com/Prime-Y01/coord-bus/releases/latest">查看本版更新</a></p>
     </section>
       <section class="demo" aria-labelledby="demo-title">
         <div class="demo-head"><h2 id="demo-title">追踪一条跨会话提问</h2><small>交互示例</small></div>
@@ -45,7 +45,7 @@
       <section id="install" class="how" aria-labelledby="how-title">
         <h2 id="how-title">安装与首次使用</h2>
         <ol><li><strong>打开「发现」</strong>在 DSH 左侧栏进入「插件」，启用「自定义插件索引」，切到「发现」。</li><li><strong>添加索引源</strong>粘贴 <code>https://github.com/Prime-Y01/coord-bus</code>，其他字段留空并保存。</li><li><strong>安装协调板</strong>点「协调板 → 安装」并启用。以后回到「发现」刷新，有新版时点「更新」。</li></ol>
-        <p>也可以<a href="./downloads/local-coord-bus-0.13.0.tgz" download>下载安装包</a>，不解压，在「插件 → 添加插件」填入下载文件的完整路径。如果以前用 TGZ 或本地目录安装，要改为在「发现」更新，先卸载旧插件，再按上面三步安装一次。</p>
+        <p>也可以<a href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">下载最新版安装包</a>，不解压，在「插件 → 添加插件」填入下载文件的完整路径。如果以前用 TGZ 或本地目录安装，要改为在「发现」更新，先卸载旧插件，再按上面三步安装一次。</p>
         <a class="more-link" href="https://github.com/Prime-Y01/coord-bus#readme">查看项目说明 <span aria-hidden="true">↗</span></a>
       </section>
       <section class="specs" aria-labelledby="specs-title">
@@ -65,7 +65,8 @@
     <section class="more" aria-labelledby="faq-title">
       <h2 id="faq-title">常见问题</h2>
       <details open><summary>怎样让一个全新会话接替旧会话？</summary><p>在旧会话点「顾问模式」并确认。创建新会话并选好工作区，不用输入消息，点「接手会话」，选旧顾问的名字并确认。插件会询问顾问各项工作的进度、待办和关键文件；顾问答复后，新会话收到交接并继续。等待答复不代表工作已完成，也不会复制整段聊天记录。</p></details>
-      <details><summary>没有有效租约也能接手吗？</summary><p>可以。选顾问按会话名交接，不需要双方认领角色。租约只决定发给 @岗位 的消息由谁接收。</p></details><details><summary>协调数据和聊天记录放在一起吗？</summary><p>协调日志单独保存在本机。顾问的交接只在前任与接收会话之间传递。</p></details>
+      <details><summary>什么时候需要「查看租约」？</summary><p>只在按岗位派工时需要，比如让发给 @评审 的消息送到本班评审会话。打开主会话输入框旁的「查看租约」，认领空岗位或确认接管有效租约；时长可选 0.5–48 小时，可以续期或释放。租约到期只是岗位空出来。接管岗位不会交接工作，点选顾问接手工作也不需要租约。</p></details>
+      <details><summary>成为顾问以后，还能收到什么？</summary><p>顾问可以接收点名的私聊、经验请教和交接请求，但不接派工、广播，不认领岗位。需要重新参与工作时，点「恢复协作」。</p></details><details><summary>协调数据和聊天记录放在一起吗？</summary><p>协调日志单独保存在本机。顾问的交接只在前任与接收会话之间传递。</p></details>
       <details>
         <summary>在哪里反馈问题？</summary>
         <p>在 <a href="https://github.com/Prime-Y01/coord-bus/issues">GitHub Issues</a> 写下版本号、操作步骤和报错信息，方便复现。</p>
@@ -82,5 +83,6 @@
     <a href="https://github.com/Prime-Y01/coord-bus/releases">版本记录 <span aria-hidden="true">↗</span></a>
   </footer>
   <script src="./detail.js"></script>
+  <script src="./coord-release.js" defer></script>
 </body>
 </html>

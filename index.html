@@ -9,6 +9,7 @@
   <link rel="icon" href="./assets/favicon.svg?v=1" type="image/svg+xml">
   <link rel="stylesheet" href="./home.css">
   <script src="./site.js" defer></script>
+  <script src="./coord-release.js" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -39,15 +40,15 @@
             <p class="context"><i></i>DeepSeek Harness 插件</p><h2>协调板</h2>
             <p class="headline">多会话协同运作，<br><strong>互通联合。</strong></p>
             <p class="intro">让旧会话成为顾问，再从新会话点选它。协调板会自动询问各项工作的进度、待办和关键文件，收到答复后接着做。不需要角色租约，也不用打第一句话。</p>
-            <div class="actions"><a class="primary" href="./coord-bus.html#install">在 DSH 中安装 <b aria-hidden="true">→</b></a><a class="secondary" href="./downloads/local-coord-bus-0.13.0.tgz" download>下载 TGZ ↓</a></div>
-            <small>v0.13.0 · 支持在 DSH「发现」页更新</small>
+            <div class="actions"><a class="primary" href="./coord-bus.html#install">在 DSH 中安装 <b aria-hidden="true">→</b></a><a class="secondary" href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">下载最新版 TGZ ↓</a></div>
+            <small><span data-coord-release>最新正式版</span> · <a href="https://github.com/Prime-Y01/coord-bus/releases/latest">查看本版更新</a></small>
           </div>
           <div class="stage"><div class="window">
             <div class="appbar"><span class="appmark"><svg aria-hidden="true"><use href="#i-coord"/></svg></span><b>协调板</b><span class="example">任务示例</span></div>
             <div class="appbody"><div class="workspace-title"><span>安装包验收</span><span class="status">本地会话</span></div>
               <div class="route" aria-hidden="true"><div><i>派</i><b>主控派工</b></div><span></span><div><i>接</i><b>验收接手</b></div><span></span><div><i>完</i><b>完成回执</b></div></div>
               <div class="taskhead"><b>任务动态</b><small>主控 → 验收</small></div>
-               <div class="event" data-steps><span class="event-icon">派</span><div><b>主控发起验收</b><p>请核对安装包中的插件版本是否为 0.13.0。</p></div><time>14:20</time></div>
+                <div class="event" data-steps><span class="event-icon">派</span><div><b>主控发起验收</b><p>请核对安装包清单的版本号是否与发布标签一致。</p></div><time>14:20</time></div>
             </div></div><div class="stepbar" data-demo="coord" hidden></div>
           </div>
         </article>
@@ -84,8 +85,8 @@
     </section>
     <section id="downloads" class="wrap downloads"><h2>产品下载</h2>
       <div class="download-grid">
-        <div class="download-card"><span class="tile-icon"><svg aria-hidden="true"><use href="#i-coord"/></svg></span><div><h3>协调板</h3><p>DeepSeek Harness · v0.13.0</p></div>
-          <div class="download-links"><a href="./downloads/local-coord-bus-0.13.0.tgz" download>下载安装包 TGZ ↓</a><a href="./coord-bus.html#install" aria-label="协调板安装教程">安装教程 →</a></div>
+        <div class="download-card"><span class="tile-icon"><svg aria-hidden="true"><use href="#i-coord"/></svg></span><div><h3>协调板</h3><p>DeepSeek Harness · <span data-coord-release>最新正式版</span></p></div>
+          <div class="download-links"><a href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">下载最新版 TGZ ↓</a><a href="./coord-bus.html#install" aria-label="协调板安装教程">安装教程 →</a></div>
         </div>
         <div class="download-card"><img class="tile-icon" src="./assets/family-icon.png" width="43" height="43" alt=""><div><h3>Family App</h3><p>Windows 10 / 11 · v0.5.0</p></div>
           <div class="download-links"><a href="https://github.com/Prime-Y01/family-app/releases/download/v0.5.0/family-app-v0.5.0.zip">下载 Windows ZIP ↓</a><a href="./family.html#install" aria-label="Family App 安装教程">安装教程 →</a></div>

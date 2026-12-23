@@ -4,9 +4,9 @@
   const panels = tabs.map(tab => document.getElementById(tab.hash.slice(1)));
   const examples = {
     coord: [
-      { label:'派工', title:'主控发起验收', text:'请核对安装包中的插件版本是否为 0.13.0。', mark:'派', time:'14:20' },
+      { label:'派工', title:'主控发起验收', text:'请核对安装包清单的版本号是否与发布标签一致。', mark:'派', time:'14:20' },
       { label:'接手', title:'验收会话已接手', text:'已回执「接手」。现在打开安装包，核对清单里的版本号。', mark:'接', time:'14:23' },
-      { label:'回执', title:'主控查看完成回执', text:'验收已完成：包名与插件清单均为 0.13.0，可以开放下载。', mark:'完', time:'14:28' }
+      { label:'回执', title:'主控查看完成回执', text:'验收已完成：插件清单与发布标签的版本一致，可以开放下载。', mark:'完', time:'14:28' }
     ],
     family: [
       { label:'选模型', title:'进入 GPT 私聊', text:'导入对应绘图模型后，打开 GPT 或通义千问私聊中的绘图面板。', mark:'画' },
