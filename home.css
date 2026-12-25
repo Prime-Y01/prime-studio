@@ -154,3 +154,5 @@ footer img { width:21px; height:21px }
   .about { padding:23px }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+.coord-git-hint { margin-top:8px; max-width:37em; color:#53617a; font-size:12px; line-height:1.7; }
+.coord-git-hint b { color:#314766; font-weight:700; }
