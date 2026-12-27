@@ -7,7 +7,7 @@
   <link rel="icon" href="./assets/favicon.svg?v=1" type="image/svg+xml">
   <meta name="color-scheme" content="light">
   <meta name="description" content="多会话协同运作，互通联合。">
-  <title>协调板 coord-bus — Primey Studio</title>
+  <title>DSH会话联合插件 coord-bus — Primey Studio</title>
   <link rel="stylesheet" href="./detail.css">
   <link rel="stylesheet" href="./milestones.css">
 </head>
@@ -26,7 +26,7 @@
     <div class="overview">
     <section class="hero">
       <span class="platform">DSH 插件</span>
-      <h1>协调板 coord-bus</h1>
+      <h1>DSH会话联合插件 coord-bus</h1>
        <p class="intro">把旧会话的工作交给新会话：点选顾问，自动交接。无需角色或租约。</p>
       <div class="buttons">
          <a class="button primary" href="#install">在 DSH 中安装 ↓</a>
@@ -43,15 +43,15 @@
 
     <div class="cols">
       <section id="install" class="how" aria-labelledby="how-title">
-        <h2 id="how-title">安装协调板：先看电脑有没有可用的 Git</h2>
-        <p class="guide-note"><b>「发现」里的索引安装和更新需要运行 DSH 的电脑能调用 Git。</b>Windows 通常要先安装 Git for Windows，装好后重启 DSH。没有安装 Git，或 DSH 检测不到 Git，也能使用协调板，请看下面的方式二。</p>
+        <h2 id="how-title">安装 DSH会话联合插件：先看电脑有没有可用的 Git</h2>
+        <p class="guide-note"><b>「发现」里的索引安装和更新需要运行 DSH 的电脑能调用 Git。</b>Windows 通常要先安装 Git for Windows，装好后重启 DSH。没有安装 Git，或 DSH 检测不到 Git，也能使用 DSH会话联合插件，请看下面的方式二。</p>
         <h3 style="margin-top:20px">方式一：Git 已就绪，在「发现」里安装并更新</h3>
-        <ol><li><strong>把协调板加到「发现」里</strong>打开 DSH 左侧「插件」，启用「自定义插件索引」。进入「发现 → 添加索引源」，粘贴 <code>https://github.com/Prime-Y01/coord-bus</code>，其他字段留空，点保存。</li><li><strong>找到「协调板」，点「安装」</strong>按提示确认并启用。左侧栏出现「协调板」就装好了，不用下载文件。</li><li><strong>以后仍在这里更新</strong>回到「发现」，点刷新；看到「更新」按钮时点它并确认。</li></ol>
+        <ol><li><strong>把 DSH会话联合插件加到「发现」里</strong>打开 DSH 左侧「插件」，启用「自定义插件索引」。进入「发现 → 添加索引源」，粘贴 <code>https://github.com/Prime-Y01/coord-bus</code>，其他字段留空，点保存。</li><li><strong>找到「DSH会话联合插件」，点「安装」</strong>按提示确认并启用。左侧栏出现「DSH会话联合插件」就装好了，不用下载文件。</li><li><strong>以后仍在这里更新</strong>回到「发现」，点刷新；看到「更新」按钮时点它并确认。</li></ol>
         <p>如果保存索引源时提示 <code>Could not fetch git+https://github.com/…</code> 或 <code>Git is unavailable on Host</code>，说明这台电脑还没准备好 Git；请直接改用方式二。</p>
         <h3 style="margin-top:20px">方式二：没有 Git，手动下载 TGZ 安装</h3>
-        <p><a class="more-link" href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">下载最新 TGZ ↓</a>　<b>不要解压。</b>打开 DSH 的「插件 → 添加插件」，粘贴刚下载文件的完整路径，安装并启用。这样可以正常使用协调板，<b>不需要先安装 Git</b>。</p>
+        <p><a class="more-link" href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">下载最新 TGZ ↓</a>　<b>不要解压。</b>打开 DSH 的「插件 → 添加插件」，粘贴刚下载文件的完整路径，安装并启用。这样可以正常使用 DSH会话联合插件，<b>不需要先安装 Git</b>。</p>
         <p>以后有新版本，需要重新下载 TGZ 并再次安装。这种方式不会在「发现」里收到更新。</p>
-        <details id="manual"><summary>以后想改用「发现」接收更新？</summary><p>先在运行 DSH 的电脑准备好 Git（Windows 通常安装 Git for Windows 并重启 DSH），再在「发现」添加索引源，从「发现」安装协调板一次。以前用 TGZ 或本地目录安装的版本不能原生更新为这个来源，需要先卸载旧版，再按方式一安装；之后就能在「发现」里点「更新」。</p></details>
+        <details id="manual"><summary>以后想改用「发现」接收更新？</summary><p>先在运行 DSH 的电脑准备好 Git（Windows 通常安装 Git for Windows 并重启 DSH），再在「发现」添加索引源，从「发现」安装 DSH会话联合插件一次。以前用 TGZ 或本地目录安装的版本不能原生更新为这个来源，需要先卸载旧版，再按方式一安装；之后就能在「发现」里点「更新」。</p></details>
         <a class="more-link" href="https://github.com/Prime-Y01/coord-bus#readme">查看项目说明 <span aria-hidden="true">↗</span></a>
       </section>
       <section class="specs" aria-labelledby="specs-title">
@@ -86,8 +86,8 @@
 
     <section class="project-history milestone-section history-coord" aria-labelledby="coord-history-title">
   <div class="milestone-heading">
-    <p class="milestone-kicker">COORDINATION BUS · RELEASE NOTES</p>
-    <h2 id="coord-history-title">协调板更新历程</h2>
+    <p class="milestone-kicker">DSH会话联合插件 · RELEASE NOTES</p>
+    <h2 id="coord-history-title">DSH会话联合插件更新历程</h2>
     <p class="milestone-lede">从接手会话、管理岗位租约，到让顾问也能聊几句。三个正式版本，三幅功能示意。</p>
   </div>
   <ol class="release-list">
@@ -128,14 +128,14 @@
       <div class="release-copy">
         <div class="release-meta"><span class="release-version">v0.12.1</span><span class="release-tag">支持 DSH 插件索引</span><span class="release-illus">功能示意</span></div>
         <h3>装进 DSH，<br>在发现里更新。</h3>
-        <p>支持 DSH 插件索引：在运行环境能调用 Git 时，在插件页添加协调板的仓库作为索引源，之后就能在「发现」里找到它、安装它，并在有新版时点「更新」。手动安装包仍然可用。</p>
+        <p>支持 DSH 插件索引：在运行环境能调用 Git 时，在插件页添加 DSH会话联合插件的仓库作为索引源，之后就能在「发现」里找到它、安装它，并在有新版时点「更新」。手动安装包仍然可用。</p>
         <div class="release-foot"><span>2026-12-23 · 正式发布</span><a href="https://github.com/Prime-Y01/coord-bus/releases/tag/v0.12.1">查看 v0.12.1 发布说明 <span aria-hidden="true">↗</span></a></div>
       </div>
       <div class="release-art art-coord-012" aria-hidden="true">
         <span class="art-note">流程示意</span>
         <div class="index-sheet">
           <span class="index-kind">DSH · 插件索引</span>
-          <strong>协调板</strong>
+          <strong>DSH会话联合插件</strong>
           <code>github.com/Prime-Y01/coord-bus</code>
           <div class="index-versions"><span>v0.9.3</span><span>v0.12.0</span><b>v0.12.1</b></div>
         </div>

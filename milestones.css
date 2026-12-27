@@ -282,7 +282,7 @@
   .switch-stamp small { margin-left: 3px; font-size: 9px; }
 }
 
-/* Coordination bus & Companion chapters: small vertical story cards. */
+/* DSH会话联合插件 & Companion chapters: small vertical story cards. */
 .release-list { display: flex; flex-direction: column; gap: 16px; margin: 0; padding: 0; list-style: none; }
 .release-card { --r-ink: #162039; --r-muted: #53617a; --r-line: rgba(34, 62, 102, .2); display: flex; flex-direction: column; min-width: 0; padding: 22px 20px 20px; color: var(--r-ink); background: var(--r-bg); border: 1px solid var(--r-line); border-radius: 24px; box-shadow: var(--r-shadow); }
 .release-copy { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
