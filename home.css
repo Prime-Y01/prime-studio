@@ -101,6 +101,11 @@ img.appmark,img.tile-icon { background:white; object-fit:contain }
 .download-links { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; column-gap:10px; margin-top:15px; padding-top:8px; border-top:1px solid #e6ebf2 }
 .download-links a { display:inline-flex; align-items:center; min-height:38px; font-size:13px; font-weight:650; color:#2759be }
 .download-links a:hover { text-decoration:underline }
+@media(min-width:1180px) {
+  .download-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px }
+  .download-card { padding:16px; gap:0 10px; align-content:start }
+  .download-links { flex-direction:column; align-items:stretch; gap:0 }
+}
 .about { display:flex; justify-content:space-between; align-items:center; gap:28px; padding:30px 34px; background:#f3f6fb; border-radius:17px }
 .about h2 { font-size:20px }
 .about p { color:var(--muted); margin-top:7px; font-size:14px }
