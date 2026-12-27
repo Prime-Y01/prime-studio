@@ -33,6 +33,7 @@
         <h1 class="sr">Primey Studio 产品体验</h1>
         <nav class="switcher" aria-label="选择产品">
           <a href="#coord" id="tab-coord"><svg aria-hidden="true"><use href="#i-coord"/></svg>DSH会话联合插件</a>
+          <a href="#coord-jc" id="tab-coord-jc">Coord-JC 插件</a>
           <a href="#family" id="tab-family"><img src="./assets/family-icon.png" width="18" height="18" alt="">Family App</a>
           <a href="#companion" id="tab-companion"><svg aria-hidden="true"><use href="#i-companion"/></svg>Companion</a>
         </nav>
@@ -53,6 +54,21 @@
                 <div class="event" data-steps><span class="event-icon">派</span><div><b>主控发起验收</b><p>请核对安装包清单的版本号是否与发布标签一致。</p></div><time>14:20</time></div>
             </div></div><div class="stepbar" data-demo="coord" hidden></div>
           </div>
+        </article>
+        <article class="product" id="coord-jc">
+          <div class="pitch">
+            <p class="context"><i></i>DeepSeek Harness 插件</p><h2>Coord-JC 插件</h2>
+            <p class="headline">在同一段对话里，<br><strong>让多个模型一起工作。</strong></p>
+            <p class="intro">在普通输入框旁选择协作成员。让一个模型排查代码，另一个读截图，中途再请第三个复核。回复、工具记录和各成员的用量都可以在原会话查看。</p>
+            <div class="actions"><a class="primary" href="./coord-jc.html#install">安装教程 <b aria-hidden="true">→</b></a><a class="secondary" href="https://github.com/Prime-Y01/Coord-JC/releases/latest/download/coord-jc.tgz">下载 TGZ ↓</a></div>
+            <small>coordinated-joint collaboration · <a href="https://github.com/Prime-Y01/Coord-JC">GitHub 源码</a></small>
+          </div>
+          <div class="stage"><div class="window">
+            <div class="appbar"><b>协作空间</b><span class="example">分工示例</span></div>
+            <div class="appbody"><div class="workspace-title"><span>定位截图里的报错</span><span class="status">同一会话</span></div>
+              <div class="route" aria-hidden="true"><div><i>码</i><b>代码排查</b></div><span></span><div><i>图</i><b>读取报错</b></div><span></span><div><i>审</i><b>复核方案</b></div></div>
+              <div class="event"><span class="event-icon">图</span><div><b>视觉成员回复编码成员</b><p>读取原图上的错误码，供编码成员继续排查。</p></div></div>
+            </div></div></div>
         </article>
         <article class="product" id="family">
           <div class="pitch">
@@ -87,6 +103,9 @@
     </section>
     <section id="downloads" class="wrap downloads"><h2>安装与下载</h2>
       <div class="download-grid">
+        <div class="download-card"><span class="tile-icon">JC</span><div><h3>Coord-JC 插件</h3><p>DeepSeek Harness · 同会话多模型</p></div>
+          <div class="download-links"><a href="./coord-jc.html#install">安装与排障 →</a><a href="https://github.com/Prime-Y01/Coord-JC/releases/latest/download/coord-jc.tgz">下载 TGZ ↓</a></div>
+        </div>
         <div class="download-card"><span class="tile-icon"><svg aria-hidden="true"><use href="#i-coord"/></svg></span><div><h3>DSH会话联合插件</h3><p>DeepSeek Harness · <span data-coord-release>最新正式版</span></p></div>
           <div class="download-links"><a href="./coord-bus.html#install">Git 就绪：DSH 安装 →</a><a href="https://github.com/Prime-Y01/coord-bus/releases/latest/download/local-coord-bus.tgz">无 Git：下载 TGZ ↓</a></div>
         </div>

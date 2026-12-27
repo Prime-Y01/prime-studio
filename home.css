@@ -92,7 +92,7 @@ img.appmark,img.tile-icon { background:white; object-fit:contain }
 .shot-note { padding:9px 19px 12px; border-top:1px solid var(--line) }
 .downloads { padding:45px 0 40px }
 .downloads h2,.about h2 { font-size:clamp(24px,2.25vw,32px); letter-spacing:-.045em; line-height:1.3 }
-.download-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:17px; margin-top:20px }
+.download-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:17px; margin-top:20px }
 .download-card { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:0 13px; border:1px solid #dfe5ef; border-radius:17px; padding:22px; background:linear-gradient(135deg,#fff 55%,#f8faff) }
 .tile-icon { width:43px; height:43px; border-radius:12px }
 .tile-icon svg { width:24px; height:24px }
@@ -157,5 +157,6 @@ footer img { width:21px; height:21px }
 .coord-git-hint { margin-top:8px; max-width:37em; color:#53617a; font-size:12px; line-height:1.7; }
 .coord-git-hint b { color:#314766; font-weight:700; }
 @media(max-width:500px) {
+  .switcher { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
   .switcher a { flex:1 1 auto; gap:4px; padding-inline:3px; white-space:nowrap; }
 }
