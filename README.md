@@ -1,16 +1,24 @@
 # Primey Studio
 
-Prime-Y01 的中文项目主页，包含 DSH会话联合插件、Family App 和 AstrBot Companion。直接打开 `index.html` 即可本地浏览。样式与交互随站提供；安装包指向各自公开发布的版本。
+Prime-Y01 的中文项目主页，包含 DSH会话联合插件、Coord-JC 插件、DSH 屏幕指导、Family App 和 AstrBot Companion。直接打开 `index.html` 即可本地浏览。安装包指向各自公开发布的版本。
 
 ## 选对安装方式
 
-使用这三个产品都不需要下载网站源码。DSH会话联合插件在 DSH 里安装；予其真实在 AstrBot 插件市场安装；只有 Family App 需要手动下载并解压。
+三个 DSH 插件在 DeepSeek Harness 里安装。予其真实在 AstrBot 插件市场安装。Family App 需要手动下载并解压。
 
 ### DSH会话联合插件
 
 在 DSH「插件」启用「自定义插件索引」→「发现」→「添加索引源」，填入 `https://github.com/Prime-Y01/coord-bus`，其余留空并保存。找到「DSH会话联合插件」，点「安装」并启用。以后在「发现」刷新并点「更新」。通常不用下载任何文件。[完整步骤与备用手动安装](./coord-bus.html#install)
 
 旧会话进入顾问模式后，新建主会话，选工作区并点「接手会话」，选顾问并确认。新会话会收到前任关于各项工作、文件与待办的答复，无需角色或租约。
+
+### Coord-JC 插件
+
+在同一个会话里选择多个模型参与对话。运行 DSH 的电脑可调用 Git 时，可添加项目仓库作为自定义索引源。也可以手动安装 TGZ。[安装与配置](./coord-jc.html#install)
+
+### DSH 屏幕指导 v0.1.0（Windows x64 预览版）
+
+在运行 DSH 0.4.0-rc.1 的电脑上[下载 TGZ](https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.0/local-screen-guide-0.1.0.tgz)，保留压缩格式，在「插件 → 添加插件」里填写文件完整路径并安装。打开普通会话，点击标题旁的「屏幕指导」，选择观察范围，核对收图模型，再开始观察。可独立使用，无需安装其他项目。[安装与隐私说明](./screen-guide.html#install)
 
 ### 予其真实 · 伴侣引擎（v1.4.0）
 
@@ -35,7 +43,7 @@ Prime-Y01 的中文项目主页，包含 DSH会话联合插件、Family App 和 
 2. 解压网站 ZIP，打开其中的 `prime-studio` 文件夹，把里面的文件和 `downloads` 等子目录上传到仓库根目录。确认仓库首页能直接看到 `index.html`。
 3. 在 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，选 `main` 和 `/(root)`，保存。
 4. 等 Pages 部署完成，用设置页的 **Visit site** 打开。普通项目仓库的网址通常是 `https://prime-y01.github.io/prime-studio/`，实际地址以设置页为准。
-5. 打开三个项目页，试用演示，检查下载和反馈入口，然后把正式网址填入征集表。
+5. 打开五个项目页，检查首页项目切换、演示、下载与反馈入口，并沿「下一个项目」确认能回到起始页。
 
 ## 更新网站
 
