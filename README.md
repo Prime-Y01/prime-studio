@@ -16,9 +16,9 @@ Prime-Y01 的中文项目主页，包含 DSH会话联合插件、Coord-JC 插件
 
 在同一个会话里选择多个模型参与对话。运行 DSH 的电脑可调用 Git 时，可添加项目仓库作为自定义索引源。也可以手动安装 TGZ。[安装与配置](./coord-jc.html#install)
 
-### DSH 屏幕指导 v0.1.0（Windows x64 预览版）
+### DSH 屏幕指导 v0.1.1（Windows x64 预览版）
 
-在运行 DSH 0.4.0-rc.1 的电脑上[下载 TGZ](https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.0/local-screen-guide-0.1.0.tgz)，保留压缩格式，在「插件 → 添加插件」里填写文件完整路径并安装。打开普通会话，点击标题旁的「屏幕指导」，选择观察范围，核对收图模型，再开始观察。可独立使用，无需安装其他项目。[安装与隐私说明](./screen-guide.html#install)
+在运行 DSH 0.4.0-rc.1 的电脑上[下载 TGZ](https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.1/local-screen-guide-0.1.1.tgz)，保留压缩格式，在「插件 → 添加插件」里填写文件完整路径并安装。打开普通会话，点击标题旁的「屏幕指导」，选择观察范围，核对收图模型，再开始观察。可独立使用，无需安装其他项目。[安装与隐私说明](./screen-guide.html#install)
 
 ### 予其真实 · 伴侣引擎（v1.4.0）
 

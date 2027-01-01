@@ -25,10 +25,10 @@
         <h1>DSH 屏幕指导</h1>
         <p class="intro">在会话里说出目标，选好允许观察的窗口。切回应用后，置顶小窗会根据画面提示下一步。你掌握键盘和鼠标，遇到问题可以随时追问。</p>
         <div class="buttons">
-          <a class="button primary" href="https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.0/local-screen-guide-0.1.0.tgz">下载 Windows 版 TGZ ↓</a>
+          <a class="button primary" href="https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.1/local-screen-guide-0.1.1.tgz">下载 Windows 版 TGZ ↓</a>
           <a class="button" href="#install">安装步骤</a>
         </div>
-        <p class="release">v0.1.0 预览版 · 适配 DSH 0.4.0-rc.1</p>
+        <p class="release">v0.1.1 预览版 · 适配 DSH 0.4.0-rc.1</p>
       </section>
       <section class="demo">
         <div class="demo-head"><h2>第一次使用</h2></div>
@@ -45,8 +45,8 @@
         <h2>安装屏幕指导</h2>
         <p>使用 Windows x64 和 DeepSeek Harness <code>0.4.0-rc.1</code>，先在 DSH 配好对话模型。安装 TGZ 无需 Git。</p>
         <ol>
-          <li><strong><a href="https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.0/local-screen-guide-0.1.0.tgz">下载安装包</a></strong>保留 <code>local-screen-guide-0.1.0.tgz</code> 原文件，无需解压。</li>
-          <li><strong>在 DSH 打开「插件 → 添加插件」</strong>填写文件的完整路径，例如 <code>C:\Downloads\local-screen-guide-0.1.0.tgz</code>。按实际下载位置修改，确认安装并启用。</li>
+          <li><strong><a href="https://github.com/Prime-Y01/dsh-screen-guide/releases/download/v0.1.1/local-screen-guide-0.1.1.tgz">下载安装包</a></strong>保留 <code>local-screen-guide-0.1.1.tgz</code> 原文件，无需解压。</li>
+          <li><strong>在 DSH 打开「插件 → 添加插件」</strong>填写文件的完整路径，例如 <code>C:\Downloads\local-screen-guide-0.1.1.tgz</code>。按实际下载位置修改，确认安装并启用。</li>
           <li><strong>在普通会话顶部打开「屏幕指导」</strong>如果当前模型只支持文字，请先选择「默认视觉模型」并保存。保存只更新设置，点击「开始观察」后才会共享画面。</li>
         </ol>
         <p class="guide-note">建议先选「单个窗口」。浏览器切换标签页后，新页面也会入图。「整个电脑」会包含所有显示器上的可见内容，请先隐藏通知和私人信息。</p>
@@ -54,7 +54,7 @@
       <section class="specs">
         <h2>项目与版本</h2>
         <label for="release-url">预览版发布页</label>
-        <div class="install-row"><input type="url" id="release-url" value="https://github.com/Prime-Y01/dsh-screen-guide/releases/tag/v0.1.0" readonly spellcheck="false"><button class="copy" type="button" data-copy="release-url" hidden>复制</button></div>
+        <div class="install-row"><input type="url" id="release-url" value="https://github.com/Prime-Y01/dsh-screen-guide/releases/tag/v0.1.1" readonly spellcheck="false"><button class="copy" type="button" data-copy="release-url" hidden>复制</button></div>
         <span class="copy-status" role="status"></span>
         <ul class="facts">
           <li><span>源码与使用指南</span><b><a href="https://github.com/Prime-Y01/dsh-screen-guide#readme">GitHub ↗</a></b></li>
@@ -65,7 +65,8 @@
       </section>
     </div>
     <section class="more" id="faq">
-      <h2>画面、语音与隐私</h2>
+        <h2>画面、语音与隐私</h2>
+      <details><summary>小窗输入和文字大小</summary><p>小窗输入框支持中文输入法，使用输入法选字时按回车不会误发送。v0.1.1 放大了正文、输入框及状态文字，并同步增大窗口和输入区域。旧小窗需要关闭后重新开启，新的窗口才会加载新版本。</p></details>
       <details><summary>截图发给谁？会产生多少次调用？</summary><p>主模型支持图片时直接收图。纯文字模型由独立设置的默认视觉模型提供画面描述和控件坐标，两个模型都可能计费。无需安装协作插件。画面变化在本地判断，稳定后才自动发送，自动请求至少间隔 6 秒。主动提问也会发送当前画面。</p></details>
       <details><summary>怎样暂停或结束共享？</summary><p>收起小窗仍会观察，点击「暂停」可停止采集并关闭语音，点右上角的 × 结束指导。DSH 会保存图片，后续会话历史可能再次发送。暂停和结束都无法撤回已提交的请求。</p></details>
       <details><summary>提示「未取得画面」或「拒绝访问」怎么办？</summary><p>确认所选窗口没有最小化，切回该窗口再试。独立弹窗、部分 GPU 画面和受保护的窗口可能无法捕获。系统拒绝捕获时，指导会暂停。关闭小窗后可重新选择允许捕获的窗口。单窗口模式不会自动扩大到整个桌面。</p></details>
